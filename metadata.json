@@ -1,0 +1,6 @@
+{
+  "name": "Naika",
+  "description": "Live screen talking assistant with real-time Gemini voice, neon audio animations, customizable voices, encrypted settings storage, and downloadable standalone HTML assistant.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

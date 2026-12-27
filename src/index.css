@@ -1,0 +1,121 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Chakra Petch", sans-serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+:root {
+  --naika-accent: #0891b2;
+  --naika-accent-glow: rgba(8, 145, 178, 0.28);
+  --naika-accent-secondary: #7c3aed;
+  --naika-surface: #ffffff;
+  --naika-surface-muted: #f1f5f9;
+  --naika-canvas: #f8fafc;
+  --naika-border: rgba(15, 23, 42, 0.1);
+}
+
+.dark {
+  --naika-accent: #00f0ff;
+  --naika-accent-glow: rgba(0, 240, 255, 0.3);
+  --naika-accent-secondary: #a855f7;
+  --naika-surface: #0b1120;
+  --naika-surface-muted: #111827;
+  --naika-canvas: #060912;
+  --naika-border: rgba(148, 163, 184, 0.14);
+}
+
+[data-accent="violet"] {
+  --naika-accent: #7c3aed;
+  --naika-accent-glow: rgba(124, 58, 237, 0.3);
+  --naika-accent-secondary: #06b6d4;
+}
+.dark[data-accent="violet"] {
+  --naika-accent: #b77bff;
+  --naika-accent-glow: rgba(183, 123, 255, 0.34);
+  --naika-accent-secondary: #00f0ff;
+}
+
+[data-accent="magenta"] {
+  --naika-accent: #db2777;
+  --naika-accent-glow: rgba(219, 39, 119, 0.28);
+  --naika-accent-secondary: #0891b2;
+}
+.dark[data-accent="magenta"] {
+  --naika-accent: #ff2a85;
+  --naika-accent-glow: rgba(255, 42, 133, 0.34);
+  --naika-accent-secondary: #00f0ff;
+}
+
+[data-accent="emerald"] {
+  --naika-accent: #059669;
+  --naika-accent-glow: rgba(5, 150, 105, 0.28);
+  --naika-accent-secondary: #0891b2;
+}
+.dark[data-accent="emerald"] {
+  --naika-accent: #00ffa3;
+  --naika-accent-glow: rgba(0, 255, 163, 0.3);
+  --naika-accent-secondary: #00d4ff;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  font-family: var(--font-sans);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tab {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.naika-grid-bg {
+  background-image:
+    linear-gradient(to right, var(--naika-border) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--naika-border) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.naika-neon-border {
+  border-color: var(--naika-accent);
+  box-shadow: 0 0 18px var(--naika-accent-glow);
+}
+
+.naika-accent-text {
+  color: var(--naika-accent);
+}
+
+.naika-accent-bg {
+  background-color: var(--naika-accent);
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.28);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
